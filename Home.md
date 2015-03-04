@@ -1,6 +1,6 @@
 Welcome to the Fusion wiki!
 
-# Credits:
+##  Credits:
 
 The following was used to complete this application libraries and code:
 

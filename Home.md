@@ -2,10 +2,9 @@ Welcome to the Fusion wiki!
 
 Credits:
 The following was used to complete this application libraries and code:
-[http://www.vogella.com/tutorials/JavaAlgorithmsDijkstra/article.html](Vogella's Java Dijkstra's Algorithm)
 
+[Vogella's Java Dijkstra's Algorithm](http://www.vogella.com/tutorials/JavaAlgorithmsDijkstra/article.html)
 
 [opencsv](http://opencsv.sourceforge.net/)
-
 
 [aFileChooser by Paul Burke](https://github.com/iPaulPro/aFileChooser)

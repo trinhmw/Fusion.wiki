@@ -1,4 +1,4 @@
-Welcome to the Fusion wiki!
+# Welcome to the Fusion wiki!
 
 ##  Credits:
 

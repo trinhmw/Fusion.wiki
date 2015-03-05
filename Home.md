@@ -15,6 +15,5 @@ The following was used to complete this application libraries and code:
 3. Tap on "Load File" and wait until you "Load Complete"
 
 ## Functions:
-* Clear Data - Deletes the files saved onto your device created by Fusion's "Load File"
 * Fusion Result - Select your two fusion materials/parts and it will tell you the result of the fusion
-* Shortest Path - Select one of your fusion materials/parts and select your desired result. Click on the left "Get Path" to get the shortest path. The right "Get Path" will do the same, but it's for when you're missing a fusion specified. It will keep appending itself. When you click on the left "Get Path," the right "Get Path" output will be cleared.  
+* Shortest Path - Select one of your fusion materials/parts and select your desired result. The left side of the screen is for your Target Fusion, in other words your main goal. The right side is there as a supplementary, such as when you don't have one of the items needed to fuse your Target, then you would use the right side, without getting distracted to the point you don't remember what you were trying to fuse in the first place. Do note that when you change your target fusion, it automatically clears the text on the right side.

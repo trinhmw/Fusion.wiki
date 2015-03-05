@@ -2,7 +2,7 @@
 
 ##  Credits:
 
-The following was used to complete this application libraries and code:
+The following was used to complete this application:
 
 [Vogella's Java Dijkstra's Algorithm](http://www.vogella.com/tutorials/JavaAlgorithmsDijkstra/article.html)  
 [opencsv](http://opencsv.sourceforge.net/)  

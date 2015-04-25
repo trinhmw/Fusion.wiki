@@ -12,7 +12,7 @@ The following was used to complete this application:
 ## Setup:
 1. Place the "DevilSurvivorFusion.csv" on your phone and install the apk
 2. Tap on "Open File" and select "DevilSurvivorFusion.csv" (or your own personal csv for another game)
-3. Tap on "Load File" and wait until you "Load Complete"
+3. Tap on "Load File" and wait until you see "Load Complete"
 
 ## Functions:
 * List Possibilities - Select one fusion result you want, and it will list all the possible fusion combinations that you can perform to get that result.

@@ -24,4 +24,3 @@ The following was used to complete this application:
 ![List Possibilities](http://i.imgur.com/CD04ywD.png)
 ![Fusion Result](http://i.imgur.com/u71t1v4.png)
 ![Path Finder](http://i.imgur.com/BrKAMV9.png)
-![Path Finder Results](http://i.imgur.com/QdH6ljYl.png)
